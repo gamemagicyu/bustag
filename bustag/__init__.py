@@ -2,4 +2,4 @@
 
 __version__ = '0.1.1'
 __author__ = 'gxtrobot <gxtrobot@gmail.com>'
-__all__ = []
+__all__ = ['config', 'database', 'models', 'spider', 'classifier', 'web']
